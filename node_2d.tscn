@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://426uhdi1n14l"]
+
+[ext_resource type="Texture2D" uid="uid://cfcrn5ol6j64p" path="res://icon.svg" id="1_wtcfe"]
+[ext_resource type="Script" uid="uid://i3oc6ygve1h1" path="res://sprite_2d.gd" id="2_0e48y"]
+
+[node name="Node2D" type="Node2D" unique_id=129980323]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=462484295]
+position = Vector2(576, 324)
+texture = ExtResource("1_wtcfe")
+script = ExtResource("2_0e48y")
+
+[node name="Person" type="Sprite2D" parent="." unique_id=1465935587]
+position = Vector2(900, 200)
+texture = ExtResource("1_wtcfe")
